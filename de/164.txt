@@ -752,7 +752,8 @@ Gemeinwohl. Wie gesagt, geht noch nicht, aber vielleicht bald.
 
 @Z: Land unter: King Tides
 
-<pic images/embarcadero-wall.ps An der Uferstraße Embarcadero hat die Stadt eine temporäre Mauer errichtet.>
+<HTMLONLY><GIF>images/pacpier.gif|</GIF></HTMLONLY>
+<PRINTONLY><pic images/pacpier-splash.ps ></PRINTONLY>
 
 <em>Angelika</em> Das Super-El-Niño-Jahr geht auch an San Francisco und der Bay
 Area nicht spurlos vorbei. Schließlich liegen wir bekanntlich direkt am
@@ -763,7 +764,8 @@ Meeresspiegel an der kalifornischen Küste zusätzlich ansteigen und verschärft
 das Ganze noch einmal. In der vergangenen Woche kam dann auch noch Starkregen
 dazu.
 
-<pic images/sandbags.ps Dieser Hausbesitzer schützt seine Garage vor aufgestautem Regenwasser.>
+<pic images/pacpier-construction.ps Bauarbeiter versuchen die halb weggeschwemmte Straße am Pier in Pacifica zu reparieren.>
+<pic images/pacpier-excavator.ps Mit großen Felsen wird die Strandmauer verstärkt.>
 
 Das Wasser konnte stellenweise nicht mehr schnell genug abfließen, weil
 die Entwässerungssysteme überlastet waren und die hohen Wasserstände in der
@@ -771,6 +773,9 @@ Bucht den Abfluss zusätzlich erschwerten. Teilweise drückte das Wasser sogar
 von unten wieder hoch. Die Mission Street bei uns in der Nähe stand
 beispielsweise völlig unter Wasser. Auch Straßenzüge in Sausalito und Marin
 wurden überschwemmt, weil die Bucht bei Flut über die Ufer trat.
+
+<pic images/pacpier-truck.ps Ein Lastwagen fährt schweres Gestein heran.>
+<pic images/pacpier-flooded-house.ps Dieses Haus am Strand lief während der Monsterflut voll Wasser.>
 
 Am Ocean Beach
 bei uns in der Stadt und in Pacifica, südlich von San Francisco, wo Michael
@@ -780,7 +785,9 @@ Wellen rissen einen größeren Teil des berühmten Piers mit sich ins Meer. Auch
 Straßen und Häuser in Küstennähe wurden überschwemmt und Schutzmauern
 beschädigt.
 
-<pic images/flood-warning.ps Michael fährt die flutgefährdete Zone mit dem Fahrrad ab.>
+<pic images/pacpier-sandbags.ps Dieses Haus am Ozeanufer in Pacific wurde trotz Sandsächen überflutet.>
+<pic images/pacpier-bench.ps Diese Bank wurde während der Monsterflut mit Sand begraben.>
+<pic images/pacpier-rail.ps Zwischen den beiden Geländern war vorher ein asphaltierter Weg.>
 
 Unser Bürgermeister Daniel Lurie rief die Bevölkerung dazu auf, möglichst zu
 Hause zu bleiben. Das wurde allerdings mit einer gewissen Zurückhaltung
@@ -789,12 +796,17 @@ bekanntlich ein hochheiliger Feiertag, an dem jeder seine Familie besucht und
 sich auf die Straße oder ins Flugzeug begibt.
 
 <pic images/flood-lurie.ps Der Bürgermeister von San Francisco warnt vor der Flut.>
+<pic images/embarcadero-wall.ps An der Uferstraße Embarcadero hat die Stadt eine temporäre Mauer errichtet.>
 
 Am Embarcadero in San Francisco
 wurde vorsorglich ein temporärer Schutzwall aufgebaut, allerdings stieg das
 Wasser in der Bay nur minimal an.
 Die Lage entspannte sich Gott sei Dank etwas, weil der
-Regen weniger heftig ausfiel als befürchtet. Und heute, an Thanksgiving,
+Regen weniger heftig ausfiel als befürchtet.
+
+<pic images/flood-warning.ps Michael fährt die flutgefährdete Zone mit dem Fahrrad ab.>
+
+Und heute, an Thanksgiving,
 strahlte die Sonne in San Francisco schon wieder vom Himmel. Allerdings ist die
 Gefahr noch nicht gebannt. Die nächsten King Tides stehen bereits an
 Weihnachten bevor. Es bleibt also spannend.
