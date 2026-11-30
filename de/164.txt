@@ -752,8 +752,8 @@ Gemeinwohl. Wie gesagt, geht noch nicht, aber vielleicht bald.
 
 @Z: Land unter: King Tides
 
-<HTMLONLY><GIF>images/pacpier.gif|</GIF></HTMLONLY>
-<PRINTONLY><pic images/pacpier-splash.ps ></PRINTONLY>
+<HTMLONLY><GIF>images/pacpier.gif|In Pacifica knallen immer noch hohe Wellen an den Strand.</GIF></HTMLONLY>
+<PRINTONLY><pic images/pacpier-splash.ps In Pacifica knallen immer noch hohe Wellen an den Strand.></PRINTONLY>
 
 <em>Angelika</em> Das Super-El-Niño-Jahr geht auch an San Francisco und der Bay
 Area nicht spurlos vorbei. Schließlich liegen wir bekanntlich direkt am
