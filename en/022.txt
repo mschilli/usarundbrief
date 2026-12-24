@@ -131,7 +131,7 @@ California, for three years.
 
 <pic images/tender.ps Angelika in kindergarten>
 
-<pic images/immi.jpg (#1) Recommended reading on the topic of US immigration.>
+<pic images/immi.ps (#1) Recommended reading on the topic of US immigration.>
 
 P.S.: If you're interested in digging deeper, there's a great on the topic:
 <LINK>http://www.amazon.de/exec/obidos/ASIN/0873378997|"US Immigration Made Easy"</LINK>
