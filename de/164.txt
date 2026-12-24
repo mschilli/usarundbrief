@@ -785,7 +785,7 @@ Wellen rissen einen größeren Teil des berühmten Piers mit sich ins Meer. Auch
 Straßen und Häuser in Küstennähe wurden überschwemmt und Schutzmauern
 beschädigt.
 
-<pic images/pacpier-sandbags.ps Dieses Haus am Ozeanufer in Pacific wurde trotz Sandsächen überflutet.>
+<pic images/pacpier-sandbags.ps Dieses Haus am Ozeanufer in Pacifica wurde trotz Sandsäcken überflutet.>
 <pic images/pacpier-bench.ps Diese Bank wurde während der Monsterflut mit Sand begraben.>
 <pic images/pacpier-rail.ps Zwischen den beiden Geländern war vorher ein asphaltierter Weg.>
 
